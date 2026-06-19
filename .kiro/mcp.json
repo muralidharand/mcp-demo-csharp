@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "math-calculator": {
+      "command": "dotnet",
+      "args": [
+        "run",
+        "--project",
+        "${workspaceFolder}/McpDemoServer/McpDemoServer.csproj",
+        "--no-build"
+      ],
+      "env": {
+        "DOTNET_ENVIRONMENT": "Production"
+      }
+    }
+  }
+}
